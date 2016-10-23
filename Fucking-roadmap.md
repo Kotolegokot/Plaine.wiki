@@ -1,4 +1,4 @@
 * Singleplayer
-** Create game over screen
-** Create scoreboard
-** Create storing scores
+    * Create game over screen
+    * Create scoreboard
+    * Create storing scores
