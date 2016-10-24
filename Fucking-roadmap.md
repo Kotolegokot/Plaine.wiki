@@ -7,6 +7,8 @@
     1. Create scoreboard
     1. Test the game on different machines
 
+* Other
+    * Make ObstacleGenerator use several threads
 
 * Multiplayer mode
     * Create mode choosing screen
