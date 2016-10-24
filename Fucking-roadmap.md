@@ -1,6 +1,5 @@
 * Singleplayer
-    * Create game over screen
+    * Store score in some database
     * Create scoreboard
-    * Create storing scores
 
 * Multiplayer
