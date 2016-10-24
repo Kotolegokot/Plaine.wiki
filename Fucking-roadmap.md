@@ -1,6 +1,8 @@
 * Singleplayer mode
     * Store score in some database
     * Create scoreboard
+    * Test the game on different machines
+    * Fix controlling
 
 * Multiplayer mode
     * Create mode choosing screen
