@@ -1,8 +1,9 @@
 * Singleplayer mode
     1. Fix controlling
-    2. Store score in some database
-    3. Create scoreboard
-    4. Test the game on different machines
+    1.
+    1. Store score in some database
+    1. Create scoreboard
+    1. Test the game on different machines
 
 
 * Multiplayer mode
