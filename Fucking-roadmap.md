@@ -4,12 +4,12 @@
     1. Make GUI look nice
          1. Make PAUSE_MENU and GAME_OVER transparent
          2. Create beautiful button sprites
-    1. !! do some items from `Multiplayer`
+    1. !! do some items from `Multiplayer mode`
     1. Create scoreboard
-    1. Test the game on different machines
 
 * Other
     * Make ObstacleGenerator use several threads
+    *. Test the game on different machines
 
 * Multiplayer mode
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
