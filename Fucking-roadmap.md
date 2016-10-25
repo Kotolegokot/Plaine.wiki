@@ -12,6 +12,6 @@
     * Make ObstacleGenerator use several threads
 
 * Multiplayer mode
-    * Create mode choosing screen
-    * Store scores in some encrypted form
-    * Create server to store scores from all over the world
+    1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
+    1. Make client only send inputs and receive objects' parameters.
+    1. Make server store scores.
