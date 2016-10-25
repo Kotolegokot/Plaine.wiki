@@ -9,7 +9,7 @@
 
 * Other
     * Make ObstacleGenerator use several threads
-    *. Test the game on different machines
+    * Test the game on different machines
 
 * Multiplayer mode
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
