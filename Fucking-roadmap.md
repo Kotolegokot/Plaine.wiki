@@ -4,7 +4,7 @@
     1. Make GUI look nice
          1. Make PAUSE_MENU and GAME_OVER transparent
          2. Create beautiful button sprites
-    1. Store score in some database
+    1. !! do some items from `Multiplayer`
     1. Create scoreboard
     1. Test the game on different machines
 
