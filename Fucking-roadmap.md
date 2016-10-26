@@ -4,6 +4,7 @@
     1. Make GUI look nice
          1. Make PAUSE_MENU and GAME_OVER transparent
          2. Create beautiful button sprites
+    1. Use appropriate numbers for positions, sizes and so on ~(0..10)
     1. !! do some items from `Multiplayer mode`
     1. Create scoreboard
 
