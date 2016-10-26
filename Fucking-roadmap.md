@@ -8,10 +8,10 @@
     1. Create scoreboard
 
 * Other
-    * Make ObstacleGenerator use several threads
     * Test the game on different machines
 
 * Multiplayer mode
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
     1. Make client only send inputs and receive objects' parameters.
     1. Make server store scores.
+    1. Make ObstacleGenerator use several threads
