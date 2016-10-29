@@ -1,4 +1,5 @@
 * Singleplayer mode
+    1. Think about the name
     1. Fix controlling
     1. Change viewport size when window is deformed
     1. Make GUI look nice
