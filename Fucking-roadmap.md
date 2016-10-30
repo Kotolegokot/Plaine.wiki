@@ -11,6 +11,7 @@
 
 * Other
     * Test the game on different machines
+    * Use Doxygen for documentation
 
 * Multiplayer mode
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
