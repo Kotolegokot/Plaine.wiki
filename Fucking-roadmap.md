@@ -11,7 +11,7 @@
     * Create beautiful labels
     * Use something different than Irrlicht's GUI :3
     * Create scoreboard
-    * Let player enter his nick somewhere
+    * Let player enter their nick somewhere
 
 * Other
     * Test the game on different machines
