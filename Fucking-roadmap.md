@@ -7,7 +7,6 @@
     1. `Other`
 
 * GUI
-    * Make PAUSE_MENU transparent (or semitransparent)
     * Create beautiful button sprites
     * Create beautiful labels
     * Use something different than Irrlicht's GUI :3
