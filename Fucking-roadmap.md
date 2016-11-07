@@ -1,6 +1,5 @@
 * Singleplayer mode
     1. Think about the name
-    1. Fix controlling
     1. `GUI`
     1. Use appropriate numbers for positions, sizes and so on ~(0..10)
     1. !! do some items from `Multiplayer`
