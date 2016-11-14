@@ -17,6 +17,7 @@
     * Use Doxygen for documentation
     * Move interfaces to include/interfaces/
     * Move generator-related things to {include,src}/generator/
+    * Use std::size_t instead of size_t
 
 * Multiplayer
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
