@@ -22,7 +22,7 @@
     * Use std::size_t instead of size_t
     * Log into a logfile by default
     * Fix setting Irrlicht objects' positions from the beginning
-    * Generate some chunks before the player before the game starts
+    * Generate some chunks in front of the player before the game starts
 
 * Multiplayer
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
