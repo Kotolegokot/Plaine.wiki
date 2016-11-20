@@ -8,7 +8,6 @@
     1. `Other`
 
 * GUI
-    * Create beautiful button sprites
     * Create beautiful labels
     * Use something different than Irrlicht's GUI :3
     * Create scoreboard
