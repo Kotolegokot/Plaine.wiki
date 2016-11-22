@@ -4,8 +4,8 @@
     1. Use appropriate numbers for positions, sizes and so on ~(0..10)
     1. Bonuses etc.
     1. Sound
-    1. !! do some items from `Multiplayer`
     1. `Other`
+    1. !! do some items from `Multiplayer`
 
 * GUI
     * Create beautiful labels
@@ -21,7 +21,6 @@
     * Use std::size_t instead of size_t
     * Log into a logfile by default
     * Fix setting Irrlicht objects' positions from the beginning
-    * Create structure holding two referencies to btDynamicWorld and IrrlichtDevice
 
 * Multiplayer
     1. Create server taking all the inputs and giving away objects' orientation, position, angular and linear velocities.
