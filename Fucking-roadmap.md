@@ -18,7 +18,6 @@
     * Use Doxygen for documentation
     * Move interfaces to include/interfaces/
     * Move generator-related things to {include,src}/generator/
-    * Use std::size_t instead of size_t
     * Log into a logfile by default
 
 * Multiplayer
