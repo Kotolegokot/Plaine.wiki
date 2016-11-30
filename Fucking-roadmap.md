@@ -16,7 +16,6 @@
 * Other
     * Test the game on different machines
     * Use Doxygen for documentation
-    * Move interfaces to include/interfaces/
     * Move generator-related things to {include,src}/generator/
     * Log into a logfile by default
 
