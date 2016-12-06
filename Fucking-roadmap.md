@@ -10,7 +10,6 @@
 * GUI
     * Create beautiful labels
     * Use something different than Irrlicht's GUI :3
-    * Create scoreboard
     * Let player enter their nick somewhere
 
 * Other
