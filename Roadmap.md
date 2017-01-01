@@ -1,8 +1,6 @@
 * Singleplayer mode
     1. `GUI`
     1. Use appropriate numbers for positions, sizes and so on ~(0..10)
-    1. Bonuses etc.
-    1. Sound
     1. `Other`
     1. !! do some items from `Multiplayer`
 
